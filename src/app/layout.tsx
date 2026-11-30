@@ -1,0 +1,3 @@
+import type {Metadata} from "next";import "./globals.css";import {Navbar,Footer,WhatsAppFloat} from "@/components/Site";
+export const metadata:Metadata={metadataBase:new URL(process.env.NEXT_PUBLIC_SITE_URL||"http://localhost:3000"),title:{default:"Restora | An Experience Beyond Dining",template:"%s | Restora"},description:"Discover thoughtful cuisine, warm hospitality and memorable dining at Restora.",openGraph:{title:"Restora — An Experience Beyond Dining",description:"A premium dining experience.",type:"website"}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><Navbar/>{children}<Footer/><WhatsAppFloat/></body></html>}
